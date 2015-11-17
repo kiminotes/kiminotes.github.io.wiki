@@ -1,1 +1,2 @@
-Welcome to the kiminotes.github.io wiki!
+
+[How to compare spring xml configuration?](How-to-compare-spring-xml-configuration)
